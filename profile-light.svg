@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 960 296" role="img" aria-labelledby="title">
+  <title id="title">Hi, I’m Sawaransh</title>
+  <defs>
+    <clipPath id="frame"><rect width="960" height="296" rx="22"/></clipPath>
+    <radialGradient id="halo" cx=".82" cy=".55" r=".55">
+      <stop stop-color="#ddd0fa"/>
+      <stop offset="1" stop-color="#ddd0fa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#6540a2" opacity=".16"/>
+    </pattern>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .line { animation: rotate 12s steps(1, end) infinite; }
+      .line:nth-child(2) { animation-delay: -8s; }
+      .line:nth-child(3) { animation-delay: -4s; }
+      .cursor { animation: blink 1s steps(1, end) infinite; }
+    }
+    @keyframes rotate { 0% { opacity: 1; } 33.33333333%, 100% { opacity: 0; } }
+    @keyframes blink { 0% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="296" fill="#f6f2ff"/>
+    <rect width="960" height="296" fill="url(#halo)"/>
+    <rect x="620" width="340" height="296" fill="url(#dots)"/>
+  </g>
+  <rect x=".75" y=".75" width="958.5" height="294.5" rx="21.25" fill="none" stroke="#d9cce9" stroke-width="1.5"/>
+
+  <g fill="#564567" font-family="ui-monospace, Menlo, Consolas, monospace">
+    <path d="M48 65h6l4-7 5 14 5-22 5 22 5-14 4 7h6" fill="none"
+      stroke="#6540a2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="104" y="71" font-size="20">@sawaransh</text>
+  </g>
+  <text x="46" y="153" fill="#241a37" font-family="system-ui, -apple-system, sans-serif"
+    font-size="56" font-weight="720" letter-spacing="-1.8">Hi, I’m <tspan fill="#6540a2">Sawaransh</tspan></text>
+  <rect x="46" y="188" width="516" height="52" rx="12" fill="#eee5fb" stroke="#d9cce9"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19">
+    <path d="m65 208 5 6-5 6" fill="none" stroke="#6540a2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#564567"><text class="line" x="85" y="221">building applied ML projects<tspan class="cursor" dx="8" opacity=".8">▏</tspan></text>
+      <text class="line" x="85" y="221" opacity="0">exploring data through visualization<tspan class="cursor" dx="8" opacity=".8">▏</tspan></text>
+      <text class="line" x="85" y="221" opacity="0">building web apps and dev tools<tspan class="cursor" dx="8" opacity=".8">▏</tspan></text></g>
+  </g>
+
+  <!-- Laptop, stacked books, and plant -->
+  <g aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M617 249h283" stroke="#d9cce9" stroke-width="2"/>
+    <path d="M638 222l12-104q1-10 11-10h136q10 0 9 10l-11 104z"
+      fill="#7652b2" stroke="#6540a2" stroke-width="2.5"/>
+    <path d="M648 217l11-99h137l-11 99z" fill="#f6f2ff" stroke="#d9cce9" stroke-width="2"/>
+    <path d="m703 151-17 13 15 13m29-29-14 32m25-29 16 13-16 13"
+      fill="none" stroke="#6540a2" stroke-width="3.5"/>
+    <path d="M619 224h186l-9 11q-4 5-14 5H643q-12 0-17-5z"
+      fill="#eee5fb" stroke="#7652b2" stroke-width="2"/>
+    <path d="M690 225h42" stroke="#6540a2" stroke-width="2"/>
+    <path d="M850 175c1-33 9-67 19-96m-16 79c-5-16-14-29-25-39m27 32c7-15 18-24 30-28"
+      stroke="#6540a2" stroke-width="2.5" fill="none"/>
+    <path d="M862 109c-12-20-3-42 16-50 6 17-2 37-16 50zM840 132c-18 1-30-10-32-25 16-1 30 10 32 25zM869 143c6-16 19-22 34-20-3 14-16 23-34 20z"
+      fill="#7652b2" stroke="#6540a2" stroke-width="1.5"/>
+    <rect x="826" y="172" width="56" height="12" rx="5" fill="#7652b2"/>
+    <path d="M831 184h46l-7 26h-32z" fill="#eee5fb" stroke="#7652b2" stroke-width="2"/>
+    <rect x="818" y="212" width="72" height="15" rx="5" fill="#7652b2"/>
+    <path d="M832 218h43" stroke="#6540a2" stroke-width="2" opacity=".7"/>
+    <rect x="812" y="229" width="86" height="13" rx="4" fill="#eee5fb" stroke="#7652b2" stroke-width="2"/>
+    <path d="M823 235h50" stroke="#6540a2" stroke-width="2" opacity=".7"/>
+  </g>
+</svg>

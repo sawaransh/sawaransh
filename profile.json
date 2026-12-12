@@ -1,0 +1,21 @@
+{
+  "name": "Sawaransh",
+  "handle": "sawaransh",
+  "bio": "I’m a computer science student building applied ML projects, data tools, and web apps.",
+  "focus": ["Machine Learning", "Data Science", "Full Stack", "Dev Tools"],
+  "terminal_lines": ["building applied ML projects", "exploring data through visualization", "building web apps and dev tools"],
+  "seconds_per_line": 4,
+  "portfolio": "https://github.com/sawaransh/portfolio",
+  "palettes": {
+    "dark": {
+      "background": "#111322", "border": "#34304b", "text": "#f5f2ff",
+      "muted": "#c4bbd9", "accent": "#c4a7fa", "accent_deep": "#8b6bd4",
+      "panel": "#1b1a2e", "glow": "#3c2a63"
+    },
+    "light": {
+      "background": "#f6f2ff", "border": "#d9cce9", "text": "#241a37",
+      "muted": "#564567", "accent": "#6540a2", "accent_deep": "#7652b2",
+      "panel": "#eee5fb", "glow": "#ddd0fa"
+    }
+  }
+}
