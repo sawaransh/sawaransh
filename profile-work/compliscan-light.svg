@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="168" viewBox="0 0 800 168" font-family="system-ui, -apple-system, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="135" viewBox="0 0 392 135" font-family="system-ui, -apple-system, sans-serif"><title>CompliScan</title>
 <defs><radialGradient id="b" cx=".04" cy=".5" r=".42"><stop stop-color="#ddd0fa"/><stop offset="1" stop-color="#f6f2ff"/></radialGradient>
 <pattern id="d" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#6540a2" opacity=".17"/></pattern></defs>
-<rect x="1" y="1" width="798" height="166" rx="20" fill="url(#b)" stroke="#d9cce9" stroke-width="1.5"/>
-<rect x="10" y="10" width="143" height="148" fill="url(#d)"/><g fill="none" stroke="#6540a2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M27 60V40h20M113 40h20v20M27 108v20h20M113 128h20v-20" stroke="#7652b2"/>
+<rect x="1" y="1" width="390" height="133" rx="16" fill="url(#b)" stroke="#d9cce9" stroke-width="1.5"/>
+<g transform="translate(3 0) scale(.51)"><rect x="10" y="10" width="143" height="148" fill="url(#d)"/><g fill="none" stroke="#6540a2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M27 60V40h20M113 40h20v20M27 108v20h20M113 128h20v-20" stroke="#7652b2"/>
 <path d="M80 42l35 18v43l-35 20-35-20V60Z" fill="#eee5fb"/>
 <path d="M45 60l35 19 35-19M80 79v44M61 52l36 19v15"/>
 <path d="M55 81v12m5-9v11m6-8v11" stroke-width="3"/>
 <path d="M24 92H137" stroke="#6540a2" opacity=".26" stroke-width="10"/>
-<path d="M24 92H137" stroke-width="3"/></g><path d="M158 24v120" stroke="#d9cce9"/><path d="M742 52l20-20m-18 0h18v18" fill="none" stroke="#6540a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><text x="186" y="48" font-size="32" font-weight="720" fill="#241a37" font-family="system-ui, -apple-system, sans-serif">CompliScan</text><text x="187" y="80" font-size="17" font-weight="500" fill="#6540a2" font-family="Menlo, Consolas, monospace">Python   /   FastAPI   /   OpenCV</text><text x="186" y="114" font-size="21" font-weight="500" fill="#564567" font-family="system-ui, -apple-system, sans-serif">Scan a package label and flag missing details</text><text x="186" y="141" font-size="21" font-weight="500" fill="#564567" font-family="system-ui, -apple-system, sans-serif">for an inspector to review.</text></svg>
+<path d="M24 92H137" stroke-width="3"/></g></g><text x="87" y="39" font-size="24" font-weight="720" fill="#241a37" >CompliScan</text><text x="88" y="64" font-size="14" font-weight="600" fill="#6540a2" >Python · FastAPI · OpenCV</text><path d="M352 39l13-13m-12 0h12v12" stroke="#6540a2" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 82H370" stroke="#d9cce9"/><text x="21" y="113" font-size="17" font-weight="500" fill="#564567" >Flag missing details on package labels.</text></svg>
