@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="168" viewBox="0 0 800 168" font-family="system-ui, -apple-system, sans-serif">
+<defs><radialGradient id="b" cx=".04" cy=".5" r=".42"><stop stop-color="#3c2a63"/><stop offset="1" stop-color="#111322"/></radialGradient>
+<pattern id="d" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#c4a7fa" opacity=".17"/></pattern></defs>
+<rect x="1" y="1" width="798" height="166" rx="20" fill="url(#b)" stroke="#34304b" stroke-width="1.5"/>
+<rect x="10" y="10" width="143" height="148" fill="url(#d)"/><g fill="none" stroke="#c4a7fa" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M27 60V40h20M113 40h20v20M27 108v20h20M113 128h20v-20" stroke="#8b6bd4"/>
+<path d="M80 42l35 18v43l-35 20-35-20V60Z" fill="#1b1a2e"/>
+<path d="M45 60l35 19 35-19M80 79v44M61 52l36 19v15"/>
+<path d="M55 81v12m5-9v11m6-8v11" stroke-width="3"/>
+<path d="M24 92H137" stroke="#c4a7fa" opacity=".26" stroke-width="10"/>
+<path d="M24 92H137" stroke-width="3"/></g><path d="M158 24v120" stroke="#34304b"/><path d="M742 52l20-20m-18 0h18v18" fill="none" stroke="#c4a7fa" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><text x="186" y="48" font-size="32" font-weight="720" fill="#f5f2ff" font-family="system-ui, -apple-system, sans-serif">CompliScan</text><text x="187" y="80" font-size="17" font-weight="500" fill="#c4a7fa" font-family="Menlo, Consolas, monospace">Python   /   FastAPI   /   OpenCV</text><text x="186" y="114" font-size="21" font-weight="500" fill="#c4bbd9" font-family="system-ui, -apple-system, sans-serif">Scan a package label and flag missing details</text><text x="186" y="141" font-size="21" font-weight="500" fill="#c4bbd9" font-family="system-ui, -apple-system, sans-serif">for an inspector to review.</text></svg>

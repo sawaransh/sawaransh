@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="168" viewBox="0 0 800 168" font-family="system-ui, -apple-system, sans-serif">
+<defs><radialGradient id="b" cx=".04" cy=".5" r=".42"><stop stop-color="#ddd0fa"/><stop offset="1" stop-color="#f6f2ff"/></radialGradient>
+<pattern id="d" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#6540a2" opacity=".17"/></pattern></defs>
+<rect x="1" y="1" width="798" height="166" rx="20" fill="url(#b)" stroke="#d9cce9" stroke-width="1.5"/>
+<rect x="10" y="10" width="143" height="148" fill="url(#d)"/><g fill="none" stroke="#6540a2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 67L80 43l47 24v46L80 134l-48-22z" fill="#eee5fb" stroke="#7652b2"/>
+<path d="M32 100l48 22 47-21M32 89l48 22 47-21" stroke="#7652b2"/>
+<path d="M32 67l48 23 47-23v13l-47 23-48-23Z" fill="#eee5fb"/>
+<path d="M32 67l48-24 47 24-47 23Z" fill="#eee5fb"/>
+<path d="M58 66l16-8m-5 14 22-11M94 84v18l7-8 6 2V77" fill="#6540a2"/></g><path d="M158 24v120" stroke="#d9cce9"/><path d="M742 52l20-20m-18 0h18v18" fill="none" stroke="#6540a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><text x="186" y="48" font-size="32" font-weight="720" fill="#241a37" font-family="system-ui, -apple-system, sans-serif">Exam Desk</text><text x="187" y="80" font-size="17" font-weight="500" fill="#6540a2" font-family="Menlo, Consolas, monospace">JavaScript   /   Offline web</text><text x="186" y="114" font-size="21" font-weight="500" fill="#564567" font-family="system-ui, -apple-system, sans-serif">Work through 65 exam answers with interactive</text><text x="186" y="141" font-size="21" font-weight="500" fill="#564567" font-family="system-ui, -apple-system, sans-serif">simulations, even when you’re offline.</text></svg>

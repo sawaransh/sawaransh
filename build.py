@@ -42,7 +42,6 @@ def profile_files(profile):
         for theme, palette in profile["palettes"].items()
     }
     alt = escape(f"Hi, I’m {profile['name']}", {'"': "&quot;"})
-    topics = " · ".join(f"`{topic}`" for topic in profile["focus"])
     readme = [
         "<picture>",
         '  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg">',
@@ -50,11 +49,7 @@ def profile_files(profile):
         f'  <img alt="{alt}" src="./profile-dark.svg" width="960">',
         "</picture>",
         "",
-        profile["bio"],
-        "",
-        topics,
-        "",
-        f'[Portfolio]({profile["portfolio"]})',
+        (ROOT / "profile-work/body.md").read_text(encoding="utf-8").rstrip(),
         "",
     ]
     return {**files, "README.md": "\n".join(readme)}
