@@ -6,7 +6,6 @@
 
 <!-- selected-work:start -->
 
-I built Footscape after watching my football club keep match stats by hand.
 
 <a href="https://footscape-phi.vercel.app/about#platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-work/footscape-dark.svg"><img width="960" src="./profile-work/footscape-light.svg" alt="Footscape live demo — organise matches, keep score and track your season."></picture></a>
 
