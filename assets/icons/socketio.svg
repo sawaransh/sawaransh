@@ -1,0 +1,15 @@
+<!-- Source: https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/socketio/socketio-original.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="95" height="22" viewBox="0 0 95 22">
+  <title>Socket.IO</title>
+  <style>
+    text { fill: #382d48; }
+    @media (prefers-color-scheme: dark) { text { fill: #e5ddef; } }
+  </style>
+  <svg x="0" y="2" width="18" height="18" viewBox="0 0 128 128" fill="#927bb8">
+    <g fill-rule="evenodd">
+    <path d="M63.951.001C28.696.001.001 28.696.001 63.951s28.695 63.95 63.95 63.95 63.95-28.695 63.95-63.95S99.206.001 63.95.001zm0 10.679c29.484 0 53.272 23.787 53.272 53.271 0 29.485-23.788 53.272-53.272 53.272-29.484 0-53.272-23.787-53.272-53.272 0-29.484 23.788-53.271 53.272-53.271z" font-weight="400" font-family="sans-serif" overflow="visible" fill-rule="nonzero"/>
+    <path d="M48.39 60.716c14.004-11.44 27.702-23.278 42.011-34.384-7.505 11.533-15.224 22.913-22.729 34.445-6.437.03-12.875.03-19.282-.061zM60.228 67.092c6.468 0 12.905 0 19.342.092-14.095 11.38-27.732 23.309-42.071 34.384 7.505-11.533 15.224-22.943 22.729-34.476z"/>
+    </g>
+  </svg>
+  <text x="24" y="16" font-family="system-ui, sans-serif" font-size="14">Socket.IO</text>
+</svg>
