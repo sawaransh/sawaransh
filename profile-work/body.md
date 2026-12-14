@@ -1,13 +1,15 @@
-<!-- selected-work:start -->
+<p align="center">
+  <a href="https://footscape-phi.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footscape-light.svg"><img src="assets/footscape-dark.svg" width="100%" alt="Footscape — React, Node.js, Socket.IO. Organise matches, keep score and track your season. Live demo."></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/sawaransh/CompliScan"><picture><source media="(prefers-color-scheme: light)" srcset="assets/compliscan-light.svg"><img src="assets/compliscan-dark.svg" width="49%" alt="CompliScan — Python, FastAPI, OpenCV. Flag missing details on package labels."></picture></a>
+  <a href="https://github.com/sawaransh/exam-desk"><picture><source media="(prefers-color-scheme: light)" srcset="assets/exam-desk-light.svg"><img src="assets/exam-desk-dark.svg" width="49%" alt="Exam Desk — JavaScript, offline web. Study offline with 65 worked answers."></picture></a>
+</p>
 
-I built Footscape after watching my football club keep match stats by hand.
+**Languages** &nbsp; JavaScript · Python · Java · HTML
 
-<a href="https://footscape-phi.vercel.app/about#platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-work/footscape-dark.svg"><img width="960" src="./profile-work/footscape-light.svg" alt="Footscape live demo — organise matches, keep score and track your season."></picture></a>
+**Technologies & tools** &nbsp; React · Node.js · Express · Socket.IO · FastAPI · OpenCV · PaddleOCR · SQLite · Mongoose · Vite · Jupyter Notebook
 
-<a href="https://github.com/sawaransh/CompliScan"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-work/compliscan-dark.svg"><img width="49%" src="./profile-work/compliscan-light.svg" alt="CompliScan — flag missing details on package labels."></picture></a> <a href="https://github.com/sawaransh/exam-desk"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-work/exam-desk-dark.svg"><img width="49%" src="./profile-work/exam-desk-light.svg" alt="Exam Desk — study offline with 65 worked answers."></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile-work/languages-dark.svg"><img width="960" src="./profile-work/languages-light.svg" alt="JavaScript 3, HTML 3, Jupyter Notebook 3, Python 1, Java 1"></picture>
-
-<p align="center"><a href="https://github.com/sawaransh/Footscape">Footscape source</a> &nbsp; · &nbsp; <a href="https://github.com/sawaransh/portfolio">Portfolio</a></p>
-
-<!-- selected-work:end -->
+<p align="center">
+  <a href="https://github.com/sawaransh/Footscape">Footscape source</a> &nbsp;·&nbsp; <a href="https://github.com/sawaransh/portfolio">Portfolio</a>
+</p>
