@@ -7,7 +7,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/sawaransh/LilacFiles"><picture><source media="(prefers-color-scheme: light)" srcset="assets/lilac-files-light.svg"><img src="assets/lilac-files-dark.svg" width="49%" alt="Lilac Files — Java, Android. Open-source file manager for Android."></picture></a>
-  <a href="https://github.com/sawaransh/EasyNotes-Desktop"><picture><source media="(prefers-color-scheme: light)" srcset="assets/easy-notes-desktop-light.svg"><img src="assets/easy-notes-desktop-dark.svg" width="49%" alt="EasyNotes Desktop — JavaScript, Electron, Android. Offline Markdown notebook with encrypted sync."></picture></a>
+  <a href="https://github.com/sawaransh/EasyNotes-Desktop"><picture><source media="(prefers-color-scheme: light)" srcset="assets/easy-notes-desktop-light.svg"><img src="assets/easy-notes-desktop-dark.svg" width="49%" alt="EasyNotes Desktop — JavaScript, Electron, Android. Markdown notebook with encrypted sync."></picture></a>
 </p>
 
 **Languages** &nbsp; JavaScript · Python · Java · HTML

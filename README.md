@@ -23,7 +23,7 @@
     src="assets/lilac-files-dark.svg" width="50%" align="top" alt="Lilac Files — Java, Android. Open-source file manager for Android."></picture></a><a
     href="https://github.com/sawaransh/EasyNotes-Desktop"><picture><source
     media="(prefers-color-scheme: light)" srcset="assets/easy-notes-desktop-light.svg"><img
-    src="assets/easy-notes-desktop-dark.svg" width="50%" align="top" alt="EasyNotes Desktop — JavaScript, Electron, Android. Offline Markdown notebook with encrypted sync."></picture></a>
+    src="assets/easy-notes-desktop-dark.svg" width="50%" align="top" alt="EasyNotes Desktop — JavaScript, Electron, Android. Markdown notebook with encrypted sync."></picture></a>
 </p>
 
 <p>
